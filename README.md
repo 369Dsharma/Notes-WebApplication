@@ -76,7 +76,7 @@ npm run dev
 ```
 
 ### 4. Access the Application
-- **Frontend**: http://localhost:3000
+- **Frontend**: http://localhost:5173
 - **Backend**: http://localhost:8080
 
 ## ⚙️ Environment Configuration
